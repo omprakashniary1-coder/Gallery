@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Creative Studio — Portfolio & Gallery</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="look.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <img class="logo" src="logo.png" alt="logo" />
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search images... " /><button>search</button>
+    </div>
+    
+
+       <nav>
+      <a href="gallery.html">Gallery</a>                        
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="upload.html">Upload</a>
+    </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Open Menu">☰</button>
+       <nav class="mobile-nav" id="mobileMenu">
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="upload.html">Upload</a>
+    </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1 class="hero-title">Art that tells a story.</h1>
+          <p class="lead">Curated pieces, modern layouts, and interactive features — browse the gallery or add your own art.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="gallery.html">View Gallery</a>
+            
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="nature.jpg" alt="Rolls Royce" />
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- ABOUT -->
+    <section id="about" class="section alt">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title">About CreativeStudio</h2>
+          <p>We create visual experiences — digital paintings, photography, and mixed media. This demo site showcases a responsive layout, lightweight JavaScript, and easy-to-follow structure so you can adapt it for your own portfolio or gallery.
+            Art is a diverse range of cultural activity centered around works utilizing creative or imaginative talents, which are expected to evoke a worthwhile experience,[1] generally through an expression of emotional power, conceptual ideas, technical proficiency, or beauty.
+          </p>c
+          <ul class="features-list">
+            <p>Responsive layout</p>
+            <p>Interactive gallery with modal</p>
+            <p>Simple contact form</p>
+          </ul>
+        </div>
+        <div>
+          <img class="about-img" src="camera.jpeg" alt="About image" />
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+<section id="contact" class="section contact-section">
+      <div class="contact-card">
+
+        <h2 class="section-title">Contact</h2>
+        <p class="section-sub">Want to work together? Send a message</p>
+
+        <form id="contactForm" class="contact-form" onsubmit="return false">
+
+          <div class="form-row">
+            <input type="text" id="name" placeholder="Your name" required />
+            <input type="number" id="mobile" placeholder="Mobile No" required />
+          </div>
+
+          <div class="form-row">
+            <input type="email" id="email" placeholder="Email address" required />
+            <input type="text" id="address" placeholder="Address" required />
+          </div>
+
+          <div class="form-row">
+            <select required>
+              <optgroup label="Type of Art">
+                <option>Nature</option>
+                <option>Games</option>
+                <option>Bike</option>
+                <option>Flower</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <textarea id="message" placeholder="Your opinion" rows="7" required></textarea>
+
+          <div class="form-actions">
+            <button id="sendBtn" class="btn primary">Send Message</button>
+          </div>
+
+          <p id="formMessage" class="form-message"></p>
+        </form>
+        <div id="contactPopup">
+    <div class="popup-box">
+        <h3>Message Sent!</h3>
+        <p>Your message has been successfully delivered.</p>
+        <button id="closeContactPopup">OK</button>
+    </div>
+</div>
+
+
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img src="https://img.freepik.com/premium-photo/art-gallery-logo_1029473-198950.jpg" alt="art gallery logo" style="width: 50px; height: 50px; border-radius: 50%;">
+      <small>© <span id="year"></span> Creative Art Studio — Built with Om prakash👍</small><body style="background-color: white; color: black">
+    <i>
+    
+        <footer >
+        <h2>
+            <i class="fa-solid fa-phone-volume fa-shake fa-sm"></i></i>Let's Connect!</h2><br>
+        <p>
+            If you're looking for a passionate designer to bring your vision to life, let's connect!</p><br>
+        <p>
+          <i class="fa-regular fa-envelope fa-beat"></i>Email:omprakashniary1gmail.com</p><br>
+        <p>
+            <i class="fa-solid fa-phone fa-beat"></i>
+            Phone: +91 8144447831 <br> 
+            <i class="fa-solid fa-phone fa-beat"></i>  
+            alt no:+91 9439492680  <br></p>
+      
+
+      <div class="social-icons">
+              <a href="https://in.linkedin.com/"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://x.com/"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="https://github.com/"><i class="fa-brands fa-github"></i></a>
+              <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+    </div>
+  </footer>
+
+ 
+
+  <script src="function.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload & Gallery</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<h2 class="title">Upload & Add to Gallery</h2>
+
+<div class="upload-container">
+    <div class="upload-box" id="uploadBox">
+        <i class="fa-solid fa-cloud-arrow-up"></i>
+        <p>Drag & Drop file here</p>
+        <span>or</span>
+        <button onclick="document.getElementById('fileInput').click()">Browse File</button>
+        <input type="file" id="fileInput" accept="image/*" hidden>
+    </div>
+
+    <p id="fileName">No file selected</p>
+    <button class="submit-btn" id="submitBtn">Submit</button>
+</div>
+
+<hr>
+
+<h2 class="title">Gallery</h2>
+
+<div class="gallery" id="gallery"></div>
+
+<script src="script2.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+
+</body>
+</html>
